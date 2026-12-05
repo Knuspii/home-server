@@ -26,8 +26,8 @@ I mainly use this for Taskmanagement, Backups and DNS Adblock.
 | 📁 Filebrowser-Quantum | File Management |
 | 💰 Wallos | Subscription Tracker |
 | ⛓️ Caddy | Reverse-Proxy and Internal SSL |
-| 🩺 Healthchecks.io | Monitor Background Jobs |
-| 🌐 Cloudflared | Cloudflare Tunnel |
+| ⛏️ Minecraft-SRV | Minecraft Server |
+| 🌐 playit | playit.gg Tunnel for Minecraft Server |
 
 ## Scripts
 | Script | Purpose |
@@ -35,6 +35,7 @@ I mainly use this for Taskmanagement, Backups and DNS Adblock.
 | daily_janitor.sh | Daily checks and cleanup |
 | backup.sh | Backups (private) |
 | check_podman.sh | Containers uptime check |
+| check_disks.sh | Check health of disks and RAID |
 | pushover.sh | Send messages to myself via Pushover |
 
 I also use [Server-VibeCheck](https://github.com/Knuspii/Server-VibeCheck)

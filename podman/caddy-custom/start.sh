@@ -23,7 +23,7 @@ run_container \
     -v "${SCRIPT_DIR}/www:/srv/www:ro" \
     "$IMAGE"
 
-# Restart Visitor Counter
+# Restart View Counter API
 echo "* Restarting view-counter..."
 pkill -f "$SCRIPT_DIR/www/view-counter/server.py" 2>/dev/null || true
 sudo -u $PODMAN_USER nohup python3 "$SCRIPT_DIR/www/view-counter/server.py" \
